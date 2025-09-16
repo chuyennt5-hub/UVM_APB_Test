@@ -1,0 +1,93 @@
+# do run.do 
+# QuestaSim-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+# -- Compiling module apb_testing_slave
+# 
+# Top level modules:
+# 	apb_testing_slave
+# QuestaSim-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+# -- Compiling interface apb_if
+# -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+# -- Compiling package apb_pkg
+# ** Note: (vlog-2286) Using implicit +incdir+C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# 
+# -- Compiling module top
+# -- Importing package apb_pkg
+# 
+# Top level modules:
+# 	top
+# vsim -coverage {-voptargs=+cover=bcestf +acc} top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.apb_pkg(fast)
+# Loading work.top(fast)
+# Loading work.apb_if(fast)
+# Loading work.apb_testing_slave(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+# 
+#           File in use by: A  Hostname: LAPTOP-LH35FQOV  ProcessID: 38948
+# 
+#           Attempting to use alternate WLF file "./wlftvh21e2".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+# 
+#           Using alternate file: ./wlftvh21e2
+# 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test apb_test...
+# UVM_INFO tb_classes/apb_driver.svh(28) @ 0: uvm_test_top.env.agent.drv [apb_driver] Driving transaction: ADDR=0x1, DATA=0xdeadbeef, WRITE=1
+# UVM_INFO tb_classes/apb_scoreboard.svh(16) @ 115: uvm_test_top.env.scoreboard [apb_scoreboard] Scoreboard received transaction: addr: 0x00000001, data: 0xdeadbeef, write: 1, rdata: 0x00000000
+# UVM_INFO tb_classes/apb_scoreboard.svh(19) @ 115: uvm_test_top.env.scoreboard [SCOREBOARD] WRITE: addr=01 data=deadbeef
+# UVM_INFO tb_classes/apb_monitor.svh(42) @ 115: uvm_test_top.env.agent.mon [apb_monitor] Monitored transaction: ADDR=0x1, DATA=0xdeadbeef, WRITE=1
+# UVM_INFO tb_classes/apb_sequence.svh(23) @ 115: uvm_test_top.env.agent.seqr@@seq [apb_sequence] Sent transaction: addr: 0x00000001, data: 0xdeadbeef, write: 1, rdata: 0x00000000
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 215: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    9
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SCOREBOARD]     1
+# [TEST_DONE]     1
+# [apb_driver]     1
+# [apb_monitor]     1
+# [apb_scoreboard]     1
+# [apb_sequence]     1
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 215 ns  Iteration: 55  Instance: /top

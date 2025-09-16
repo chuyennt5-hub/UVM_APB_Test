@@ -1,0 +1,208 @@
+m255
+K4
+z2
+13
+cModel Technology
+Z0 dD:/2025/SOC/Practive
+!s112 0.1
+!i10d 8192
+!i10e 25
+!i10f 100
+T_opt
+Z1 V0AaR[SnJTKIMN2UPIObX>3
+Z2 04 3 4 work top fast 0
+Z3 =1-b4a9fcdf7a6e-68c0000b-160-4cd8
+Z4 o-quiet -auto_acc_if_foreign -work work +acc
+Z5 n@_opt
+Z6 OL;O;10.2c;57
+Z7 dD:/2025/SOC/Practive
+Z8 !s110 1757413387
+T_opt1
+Z9 VbUE2>6NQV;fQW99>86nkI2
+R2
+Z10 =1-b4a9fcdf7a6e-68c922c2-5d-56a8
+R4
+Z11 n@_opt1
+R6
+R7
+Z12 !s110 1758012098
+T_opt2
+Z13 V_Q7?YnTOf8B^a@B8a:oP=2
+R2
+Z14 =1-b4a9fcdf7a6e-68c92542-19-4f44
+Z15 o-quiet -auto_acc_if_foreign -work work +cover=bcestf +acc
+Z16 n@_opt2
+R6
+R7
+Z17 !s110 1758012738
+Z18 !s102 +cover=bcestf
+Yapb_if
+Z19 DXx6 sv_std 3 std 0 22 `a<MJET1=lN@jzbA7kHm;1
+Z20 DXx6 mtiUvm 7 uvm_pkg 0 22 6c<UYR5cbJC8ZT=63Rnh52
+Z21 !s110 1758012906
+!i10b 1
+Z22 !s100 <O2:?eH`eba>FI>f4;GP_3
+Z23 I@am_ZaNQ^^HSCCINGT4ce1
+Z24 V`JN@9S9cnhjKRR_L]QIcM3
+Z25 !s105 apb_if_sv_unit
+S1
+R7
+Z26 w1757871176
+Z27 8apb_if.sv
+Z28 Fapb_if.sv
+L0 1
+Z29 OL;L;10.2c;57
+r1
+!s85 0
+31
+Z30 !s108 1758012905.925000
+Z31 !s107 tb_classes/apb_test.svh|tb_classes/apb_env.svh|tb_classes/apb_agent.svh|tb_classes/apb_scoreboard.svh|tb_classes/apb_monitor.svh|tb_classes/apb_driver.svh|tb_classes/apb_sequencer.svh|tb_classes/apb_sequence.svh|tb_classes/apb_seq_item.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|top.sv|apb_pkg.sv|apb_if.sv|
+Z32 !s90 -cover|bcestf|+acc|-f|tb.f|
+!i111 0
+Z33 !s102 -cover bcestf
+Z34 o-cover bcestf +acc -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF
+Z35 !s92 -cover bcestf +acc +incdir+tb_classes -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF
+Xapb_pkg
+R19
+R20
+R21
+!i10b 1
+Z36 !s100 M@oh9PY=WGnkmzETd=c8X2
+Z37 IcFi<AdY?L7aQCD@]_7V_I0
+Z38 VcFi<AdY?L7aQCD@]_7V_I0
+S1
+R7
+Z39 w1758012211
+Z40 8apb_pkg.sv
+Z41 Fapb_pkg.sv
+Z42 FC:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+Z43 FC:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh
+Z44 FC:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh
+Z45 FC:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh
+Z46 FC:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh
+Z47 FC:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh
+Z48 FC:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh
+Z49 FC:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh
+Z50 FC:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh
+Z51 FC:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh
+Z52 FC:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh
+Z53 FC:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh
+Z54 Ftb_classes/apb_seq_item.svh
+Z55 Ftb_classes/apb_sequence.svh
+Z56 Ftb_classes/apb_sequencer.svh
+Z57 Ftb_classes/apb_driver.svh
+Z58 Ftb_classes/apb_monitor.svh
+Z59 Ftb_classes/apb_scoreboard.svh
+Z60 Ftb_classes/apb_agent.svh
+Z61 Ftb_classes/apb_env.svh
+Z62 Ftb_classes/apb_test.svh
+L0 1
+R29
+r1
+!s85 0
+31
+R30
+R31
+R32
+!i111 0
+R33
+R34
+R35
+Xapb_seq_item_svh_unit
+R19
+R20
+Z63 IPLk]n]9PE216l08;EiNPQ3
+Z64 VPLk]n]9PE216l08;EiNPQ3
+S1
+R7
+Z65 w1758008212
+Z66 8tb_classes/apb_seq_item.svh
+R54
+R42
+R43
+R44
+R45
+R46
+R47
+R48
+R49
+R50
+R51
+R52
+R53
+L0 1
+R29
+r1
+31
+Z67 o-L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF
+Z68 !s110 1758008215
+Z69 !s100 87SV4`?o]zF[lUo6ilKjM3
+Z70 !s108 1758008214.759000
+Z71 !s107 C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|C:/questasim64_10.2c/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|tb_classes/apb_seq_item.svh|
+Z72 !s90 tb_classes/apb_seq_item.svh|
+!i10b 1
+!i103 1
+!s85 0
+!i111 0
+vapb_testing_slave
+R19
+Z73 !s100 27e`6^S:]EUG1V17b]^Za1
+Z74 IgNhhSB5@@cD4]l0d>mU^^0
+R24
+Z75 !s105 apb_testing_slave_sv_unit
+S1
+R7
+Z76 w1757402202
+Z77 8apb_testing_slave.sv
+Z78 Fapb_testing_slave.sv
+L0 1
+R29
+r1
+31
+Z79 !s90 apb_testing_slave.sv|
+R67
+Z80 !s110 1758012905
+!i10b 1
+!s85 0
+Z81 !s108 1758012905.786000
+Z82 !s107 apb_testing_slave.sv|
+!i111 0
+vtop
+R19
+R20
+Z83 DXx4 work 7 apb_pkg 0 22 cFi<AdY?L7aQCD@]_7V_I0
+R21
+!i10b 1
+Z84 !s100 8oMgfhmBJbQMO84?`lfoE3
+Z85 I86z?CXS=;_?O=41nR:za@2
+R24
+Z86 !s105 top_sv_unit
+S1
+R7
+Z87 w1758009759
+Z88 8top.sv
+Z89 Ftop.sv
+R42
+R43
+R44
+R45
+R46
+R47
+R48
+R49
+R50
+R51
+R52
+R53
+L0 1
+R29
+r1
+!s85 0
+31
+R30
+R31
+R32
+!i111 0
+R33
+R34
+R35
